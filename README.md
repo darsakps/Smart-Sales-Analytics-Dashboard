@@ -4,6 +4,10 @@ An interactive Sales Analytics Dashboard built using **Python**, **Streamlit**, 
 
 ---
 
+## 🚀 Live Demo
+
+🔗 https://your-app-name.streamlit.app
+
 ## 🚀 Features
 
 - 📂 Upload CSV sales dataset
