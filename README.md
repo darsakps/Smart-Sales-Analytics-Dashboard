@@ -63,9 +63,9 @@ Smart-Sales-Analytics-Dashboard/
 
 ---
 
-### Sales Analysis
+### Sales Analytics
 
-![Sales Analysis](Screenshots/sales_analysis.png)
+![Sales Analytics](Screenshots/sales_analytics.png)
 
 ---
 
